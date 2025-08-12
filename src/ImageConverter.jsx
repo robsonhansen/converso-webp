@@ -143,6 +143,7 @@ function ImageConverter() {
 
   return (
     <div className={styles.container}>
+      <div className={styles.content}>
       <h2 className={styles.title}>
         Conversor PNG/JPEG para WebP Otimizado
       </h2>
@@ -225,7 +226,9 @@ function ImageConverter() {
       )}
       
     </div>
-  );
+  </div>
+);
+
 }
 
 export default ImageConverter;
