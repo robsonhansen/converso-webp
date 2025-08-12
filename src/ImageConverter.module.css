@@ -1,0 +1,268 @@
+/* Container principal */
+.container {
+  max-width: 700px;
+  margin: 8rem auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
+  padding: 32px;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* Título principal */
+.title {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #1a73e8;
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+/* Seção de informações de otimização */
+.optimizationInfo {
+  margin-bottom: 24px;
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.optimizationTitle {
+  margin: 0 0 8px 0;
+  color: #333;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.optimizationList {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.optimizationList li {
+  margin-bottom: 4px;
+}
+
+/* Input de arquivo */
+.fileInput {
+  margin-bottom: 24px;
+  width: 100%;
+  padding: 12px;
+  border: 2px dashed #1a73e8;
+  border-radius: 8px;
+  background: #f8f9ff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.fileInput:hover {
+  background: #f0f4ff;
+  border-color: #0d47a1;
+}
+
+/* Grid de previews */
+.previewGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.previewItem {
+  text-align: center;
+}
+
+.previewImage {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.previewImage:hover {
+  transform: scale(1.05);
+}
+
+.previewName {
+  font-size: 12px;
+  margin-top: 4px;
+  word-break: break-word;
+  color: #333;
+}
+
+.previewSize {
+  font-size: 11px;
+  color: #666;
+  margin-top: 2px;
+}
+
+/* Botões */
+.button {
+  width: 100%;
+  padding: 14px 0;
+  font-size: 16px;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.buttonPrimary {
+  background: #1a73e8;
+}
+
+.buttonPrimary:hover:not(:disabled) {
+  background: #1557b0;
+  transform: translateY(-1px);
+}
+
+.buttonPrimary:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.buttonSuccess {
+  background: #28a745;
+  display: none;
+}
+
+.buttonSuccess:hover {
+  background: #1e7e34;
+  transform: translateY(-1px);
+}
+
+.buttonHidden {
+  display: none;
+}
+
+.buttonVisible {
+  display: block;
+}
+
+/* Status */
+.status {
+  text-align: center;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.statusError {
+  color: #dc3545;
+}
+
+.statusSuccess {
+  color: #1a73e8;
+}
+
+/* Barra de progresso */
+.progressContainer {
+  width: 100%;
+  background: #eee;
+  border-radius: 8px;
+  height: 12px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.progressBar {
+  height: 100%;
+  background: #1a73e8;
+  border-radius: 8px;
+  transition: width 0.3s ease;
+}
+
+/* Estatísticas de compressão */
+.compressionStats {
+  margin-top: 24px;
+  padding: 16px;
+  background: #f0f8f0;
+  border-radius: 8px;
+  border-left: 4px solid #28a745;
+}
+
+.compressionTitle {
+  margin: 0 0 12px 0;
+  color: #0d7527;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.compressionItem {
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: #333;
+  line-height: 1.4;
+}
+
+.compressionName {
+  font-weight: 600;
+}
+
+.compressionReduction {
+  color: #0d7527;
+  font-weight: 600;
+}
+
+/* Animações */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fadeIn {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .container {
+    margin: 20px auto;
+    padding: 20px;
+    max-width: calc(100% - 40px);
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .previewGrid {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 12px;
+  }
+
+  .previewImage {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    margin: 10px auto;
+    padding: 16px;
+    max-width: calc(100% - 20px);
+  }
+
+  .previewGrid {
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  }
+
+  .previewImage {
+    width: 80px;
+    height: 80px;
+  }
+}
